@@ -28,3 +28,17 @@ CREATE TABLE `RssData` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 
 ```
+
+### C. RSS 에 링크된 본문의 데이터를 수집
+
+```
+CREATE TABLE `RssText` (
+  `rss_id` int(11) unsigned NOT NULL,
+  `content` text,
+  `is_token` char(1) NOT NULL DEFAULT '0',
+  PRIMARY KEY (`rss_id`),
+  KEY `text_token_idx` (`is_token`),
+  CONSTRAINT `rsstext_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `RssData` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+```
