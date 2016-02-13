@@ -10,3 +10,6 @@
 - python (web crawler, analysis , etc)
 - RDBMS (mysql or mariadb)
 - hadoop , spark
+
+## ALGORITHM PLAN
+* classifier naive bayes -> Word2Vec -> ?
