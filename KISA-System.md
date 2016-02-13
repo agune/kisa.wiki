@@ -4,6 +4,7 @@
 
 ## DOC
 - schema
+- python spec
 
 ## INFRA TECH
 - python (web crawler, analysis , etc)
