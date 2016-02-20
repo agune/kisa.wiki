@@ -42,3 +42,33 @@ CREATE TABLE `RssText` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 
 ```
+
+
+### D. 제목 형태소 분석 term 저장
+
+```
+CREATE TABLE `tokenTitle` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `rss_id` int(11) unsigned NOT NULL,
+  `term` text,
+  PRIMARY KEY (`id`),
+  KEY `rss_id` (`rss_id`),
+  CONSTRAINT `tokentitle_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `rssData` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8
+
+```
+
+
+
+### E. 요약내용 형태소 분석 term 저장
+
+```
+CREATE TABLE `tokenContent` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `rss_id` int(11) unsigned NOT NULL,
+  `term` text,
+  PRIMARY KEY (`id`),
+  KEY `rss_id` (`rss_id`),
+  CONSTRAINT `tokencontent_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `rssData` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+```
