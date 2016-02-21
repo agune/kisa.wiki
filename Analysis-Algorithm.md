@@ -1,0 +1,3 @@
+- LSA
+- LDA
+- word2vec
