@@ -53,7 +53,7 @@ CREATE TABLE `tokenTitle` (
   `term` text,
   PRIMARY KEY (`id`),
   KEY `rss_id` (`rss_id`),
-  CONSTRAINT `tokentitle_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `rssData` (`id`) ON DELETE CASCADE
+  CONSTRAINT `tokentitle_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `RssData` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB  DEFAULT CHARSET=utf8
 
 ```
@@ -69,6 +69,6 @@ CREATE TABLE `tokenContent` (
   `term` text,
   PRIMARY KEY (`id`),
   KEY `rss_id` (`rss_id`),
-  CONSTRAINT `tokencontent_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `rssData` (`id`) ON DELETE CASCADE
+  CONSTRAINT `tokencontent_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `RssData` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
