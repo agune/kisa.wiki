@@ -2,6 +2,6 @@
 - LDA
 - word2vec
 
-## LSA 시스템
+## 1. LSA
 
 ![lsa system](https://raw.githubusercontent.com/agune/kisa/master/document/System.png)
