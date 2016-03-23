@@ -72,3 +72,31 @@ CREATE TABLE `tokenContent` (
   CONSTRAINT `tokencontent_ibfk_1` FOREIGN KEY (`rss_id`) REFERENCES `RssData` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
+
+### F. term index 저장 
+
+```
+
+CREATE TABLE keyword_index
+(
+  id int(10) unsigned NOT NULL AUTO_INCREMENT, 
+  term text,
+  PRIMARY KEY(id)
+)
+
+
+```
+
+
+### G. 관련 문서 저장 테이블 
+
+```
+
+CREATE TABLE ralated_doc
+(
+  rss_id int(11) unsigned NOT NULL,
+  doc_id int(11) unsigned NOT NULL,
+  PRIMARY KEY(rss_id, doc_id)
+)
+
+```
