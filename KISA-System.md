@@ -12,4 +12,5 @@
 - hadoop , spark
 
 ## ALGORITHM PLAN
-* classifier naive bayes -> Word2Vec -> ?
+*  LSA -> LDA -> Word2Vec -> ?
+* classifier naive bayes
