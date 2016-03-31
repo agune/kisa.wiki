@@ -1,5 +1,6 @@
 ## What?
 - classification & Clustering 기술을 연구한다.
+- text mining 
 
 
 ## DOC
