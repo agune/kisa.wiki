@@ -5,7 +5,6 @@
 
 ### TASK
 
-* CLASSIFICATION KISA BATA 구현중
+* [CLASSIFICATION & CLUSTERING KISA BATA](https://github.com/agune/kisa/wiki/KISA-System)  연구중 
 
-
-* [KISA System](https://github.com/agune/kisa/wiki/KISA-System)  연구중 
+* KBOT (NLP & Deep Learning Research)
