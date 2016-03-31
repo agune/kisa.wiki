@@ -7,4 +7,4 @@
 
 * [CLASSIFICATION & CLUSTERING KISA BATA](https://github.com/agune/kisa/wiki/KISA-System)  연구중 
 
-* KBOT (NLP & Deep Learning Research)
+* [KBOT (NLP & Deep Learning Research)](https://github.com/agune/kisa/wiki/KBOT)
